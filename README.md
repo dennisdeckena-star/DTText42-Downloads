@@ -11,7 +11,7 @@ Die Windows-Fassung ist aktuell nur eine einfache Texteditor-Basis mit Öffnen u
 
 ## Ubuntu/Linux-Version
 
-Die Linux-Version ist für Ubuntu verfügbar. Die separate Windows-Texteditor-Basis verändert das Linux-Projekt nicht und wird derzeit noch nicht zum Download angeboten.
+Die Linux-Version ist für Ubuntu verfügbar. Die separate Windows-Texteditor-Basis verändert das Linux-Projekt nicht und wird derzeit nicht zum Download angeboten.
 
 **Ins Textfeld klicken. F9 halten. Sprechen. F9 loslassen. Text erscheint.**
 
@@ -152,7 +152,7 @@ Ein erfolgreicher Test bestätigt deine konkrete Rechner- und Anwendungskombinat
 
 Inspiriert wurde DTText42 von Christoph Magnussens **BlitzText** für Apple. DTText42 ist eine eigenständige Umsetzung für Ubuntu Linux und entwickelt die Grundidee weiter: von der schnellen Spracheingabe bis zur bewussten Textverbesserung und einer vollständigen lokalen Textbibliothek.
 
-Der Name **Deep Thought Text 42** ist eine augenzwinkernde Anlehnung an *Deep Thought* und die berühmte Zahl 42 aus *Per Anhalter durch die Galaxis*. DTText42 ist dennoch ein eigenständiges Projekt und kein Bestandteil einer anderen Anwendung. BlitzText und die genannten Werke und Marken gehören ihren jeweiligen Rechteinhabern; es besteht keine offizielle Verbindung.
+Der Name **Deep Thought Text 42** ist eine augenzwinkernde Anlehnung an *Deep Thought* und die berühmte Zahl 42 aus *Per Anhalter durch die Galaxis*. DTText42 ist dennoch ein eigenständiges Projekt und kein Bestandteil einer anderer Anwendung. BlitzText und die genannten Werke und Marken gehören ihren jeweiligen Rechteinhabern; es besteht keine offizielle Verbindung.
 
 ## Integritätsprüfung
 
@@ -167,3 +167,7 @@ Prüfen mit: `sha256sum DTText42-0.5.8-Installieren`
 Die lokale Transkription, Zwischenablage und Textbibliothek funktionieren ohne externe Text-KI. Wer optionale Cloud- oder KI-Anbieter aktiviert, benötigt gegebenenfalls einen eigenen API-Schlüssel; abhängig vom Anbieter können Kosten und eigene Datenschutzbedingungen gelten.
 
 Dieses öffentliche Repository dient ausschließlich als offizielle Downloadseite. Der Anwendungsquellcode wird getrennt in einem privaten Repository verwaltet.
+
+## Lizenz
+
+DTText42 ist kostenlos für private Zwecke sowie für Aus- und Weiterbildung nutzbar. Alle Rechte vorbehalten; Details regelt die Datei [LICENSE](LICENSE) in diesem Repository. Kommerzielle Nutzung und Weitergabe benötigen die schriftliche Zustimmung des Rechteinhabers.
